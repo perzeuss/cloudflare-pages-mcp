@@ -62,15 +62,15 @@
     "@semantic-release/changelog": "7.0.0",
     "@semantic-release/git": "11.0.1",
     "@types/express": "^5.0.0",
-    "@types/node": "^26.6.10",
+    "@types/node": "^26.6.11",
     "@types/supertest": "^7.2.1",
-    "eslint": "^10.15.0",
-    "eslint-config-prettier": "10.1.8",
-    "prettier": "3.10.1",
+    "eslint": "^10.16.0",
+    "eslint-config-prettier": "10.2.0",
+    "prettier": "3.10.2",
     "semantic-release": "^25.0.8",
     "supertest": "^7.3.2",
     "tsx": "^4.23.1",
     "typescript": "5.9.3",
-    "typescript-eslint": "8.74.0"
+    "typescript-eslint": "8.75.0"
   }
 }
